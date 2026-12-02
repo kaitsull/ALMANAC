@@ -1,6 +1,6 @@
 # ALMANAC
 
-### **A**nnotated **L**ongitudinal **M**ultiome **A**tlas of **N**eural **a**nd **C**ellular development
+_**A**nnotated **L**ongitudinal **M**ultiome **A**tlas of **N**eural **a**nd **C**ellular development_
 
 Source code for the ALMANAC web application - a searchable interface to
 single-nucleus multiome (RNA+ATAC) data from mouse ventral midbrain across
